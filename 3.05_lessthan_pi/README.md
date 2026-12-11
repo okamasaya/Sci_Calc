@@ -8,10 +8,19 @@
 - [同じ点で円を挟む構成](proofs.md#4-ピタゴラス点を結び同じ点で接線を引く)では、6つの整数座標から $386/125<\pi<244/77$ を得ます。内側は弦、外側は接線で作ります。
 - [分数での検算](verify_bounds.py)はPythonの標準ライブラリだけで実行できます。導出で得た有限和・積や面積、閾値との比較を確認します。
 
+## 投稿原稿
+
+- [Zenn版 ― 東大入試の「π > 3.05」を解き直す](articles/zenn-pi-lower-and-upper-bounds.md)
+- [Qiita版 ― Pythonの分数演算で円周率の上下限を求める](articles/qiita-pi-bounds-with-fractions.md)
+
+Qiitaのタグ候補は `Python`、`数学`、`円周率` です。
+
+## 検算の実行
+
 リポジトリのルートで実行します。
 
 ```sh
-python3 pi_bounds/verify_bounds.py
+python3 3.05_lessthan_pi/verify_bounds.py
 ```
 
 別解の候補出しにはChatGPTを使い、この記録では式と評価の向きを確認して整理しました。
